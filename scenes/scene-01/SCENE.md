@@ -69,7 +69,7 @@ as one thought.
 
 ### Shot 3 · 5.00–8.10 seconds · The question and the rocket
 
-- **Framing:** the card, smaller, with open night sky beside or above it.
+- **Framing:** the card with open night sky above it in portrait and beside it in landscape.
 - **Camera:** a short slide from 5.00 to 5.80 seconds, then locked off.
 - **Action:** the card stays on Square and stays lit. While the question is asked, the sky is empty. On the word “launch”,
   at 7.15 seconds, the “Launch” entry in the navigation lights, the official rocket lifts and climbs on a trail of ice
@@ -116,8 +116,8 @@ confirmed with the narrator before the picture is locked.
 - **0.00–0.85 seconds** — No narration.
 - **0.85–2.40 seconds** — “The fourth badge fits.”
 - **2.60–4.85 seconds** — “That’s The Factory, on Square.”
-- **5.10–7.55 seconds** — “So, how can I help a launch?”
-- **7.55–9.00 seconds** — No narration.
+- **5.10–7.60 seconds** — “So, how can I help a launch?”
+- **7.60–9.00 seconds** — No narration.
 
 All three captions fit on one line in both layouts. The question is read as the viewer’s own thought, light and curious,
 with the small pause after “So” that the comma gives it.

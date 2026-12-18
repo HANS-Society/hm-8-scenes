@@ -33,7 +33,7 @@ one pool.
 
 ### Shot 1 · 21.00–23.00 seconds · Joined, beside the lock
 
-- **Framing:** the tray, centred and large: eight places in a row of rounded slots, with a padlock at its right end.
+- **Framing:** the tray, centred and large: eight places in rounded slots, with a shut padlock right beside it.
 - **Camera:** locked off.
 - **Action:** Nia’s card lands in the third place at 21.15 seconds and becomes her picture on solid amber. The other seven
   places are dashed, grey and blank, with no names and no faces. Two labels sit side by side: “Joined”, lit, under Nia’s
@@ -41,8 +41,8 @@ one pool.
   stays shut. Everything then holds still.
 - **Where to look:** “Joined”, then the padlock. The tug pulls the eye from one to the other, which is the whole sentence
   in one move.
-- **Portrait:** the tray runs the full width as two rows of four, between 560 and 960 pixels down, with the padlock
-  centred below the second row and the two labels on one line.
+- **Portrait:** the tray is two rows of four at the left, 72 to 740 pixels across and 560 to 900 down. The padlock stands to
+  its right, 790 to 1008 across. The two labels share one line below, each under its own thing.
 - **Landscape:** one row of eight in the middle of the frame, 360 to 1440 pixels across, with the padlock at its right
   end.
 - **Transition:** the tray glides down, in portrait, or stays level and shrinks towards the centre, in landscape.
@@ -60,9 +60,9 @@ one pool.
 - **Where to look:** the goal, then the dots, then the tile that has none.
 - **Portrait:** the tile sits top right between 96 and 240 pixels down. The meter runs full width between 340 and 520. The
   two sources sit under its left and right ends, 550 to 660, with dots rising into it. The tray rests between 740 and 980.
-- **Landscape:** the meter runs from 96 to 1380 pixels across, between 96 and 250 down. The sources sit at the left, one
-  above the other. The tile sits at the far right, from 1500 to 1824, with 120 pixels of empty navy around it. The tray is
-  in the centre.
+- **Landscape:** the meter runs from 96 to 1300 pixels across, between 96 and 250 down. The sources sit at the left, one
+  above the other. The tile sits at the far right, from 1420 to 1848, with 120 pixels of empty navy between it and the
+  meter. The tray is in the centre.
 - **Transition:** the meter, sources and tile dim together as the next sentence begins, and stay readable.
 
 ### Shot 3 · 27.20–30.50 seconds · The pool
@@ -70,11 +70,12 @@ one pool.
 - **Framing:** the same picture, with the light now on the padlock.
 - **Camera:** locked off.
 - **Action:** on “1 million UBAI”, at 29.30 seconds, the official UBAI coin settles next to the padlock with “1,000,000
-  UBAI · split equally”. On “equally” eight fine lines of equal length run from the coin to the eight places. They are
-  dashed and grey, because nothing has been paid.
-- **Where to look:** the coin, which is the only new thing, then the eight equal lines.
+  UBAI · split equally”. At 29.90 seconds eight fine lines of the same weight run from the coin to the eight places. They
+  are dashed and grey, because nothing has been paid.
+- **Where to look:** the coin, which is the only new thing, then the eight matching lines.
 - **Portrait:** the coin and amount sit under the tray between 1010 and 1130 pixels down, on one line.
-- **Landscape:** the coin and amount sit to the right of the padlock, 1240 to 1824 pixels across, level with the tray.
+- **Landscape:** the coin and amount sit to the right of the padlock, 1240 to 1848 pixels across, level with the tray,
+  with the amount above “split equally”.
 - **Transition:** none; the next words arrive in the same still frame.
 
 ### Shot 4 · 30.50–34.00 seconds · What is claimed, and two bonuses
@@ -130,7 +131,8 @@ sooner and the quiet hold grows. The picture does not change.
 | 25.00 | The goal mark glows | The words “100,000” |
 | 25.20 | The “Outside the goal” tile appears | Under “impressions”, so the two are told apart |
 | 29.30 | The coin and the amount | The words “1 million” |
-| 30.50 | Eight equal lines, then the button | The word “equally” |
+| 29.90 | Eight matching lines reach the eight places | The end of “UBAI” |
+| 30.50 | The button arrives | The word “equally” |
 | 31.30 | Everything is still | The voice ends and the pause begins |
 
 ### Sound
