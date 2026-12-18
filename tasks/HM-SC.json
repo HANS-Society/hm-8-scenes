@@ -1,0 +1,19 @@
+{
+  "key": "HM-SC",
+  "kind": "build",
+  "title": "Write every scene and shot",
+  "ubai": 72000,
+  "hours": 7,
+  "dependsOn": [],
+  "paths": [
+    "scenes/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/scene-01.test.mjs",
+    "tests/public/scene-02.test.mjs",
+    "tests/public/scene-03.test.mjs",
+    "tests/public/scene-04.test.mjs",
+    "tests/public/scene-05.test.mjs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "HM-OV",
+  "kind": "assemble",
+  "title": "Review the storyboard and write the overview",
+  "ubai": 18000,
+  "hours": 5,
+  "dependsOn": [
+    "HM-SC"
+  ],
+  "paths": [
+    "summary/**",
+    "scenes/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/overview.test.mjs"
+  ]
+}
