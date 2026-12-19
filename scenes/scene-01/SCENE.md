@@ -72,13 +72,13 @@ as one thought.
 - **Framing:** the card with open night sky above it in portrait and beside it in landscape.
 - **Camera:** a short slide from 5.00 to 5.80 seconds, then locked off.
 - **Action:** the card stays on Square and stays lit. While the question is asked, the sky is empty. On the word “launch”,
-  at 7.15 seconds, the “Launch” entry in the navigation lights, the official rocket lifts and climbs on a trail of ice
-  blue light. The full midnight navy HANS tile and the word “Launch” settle together in the sky at 7.60 seconds and hold
+  at 7.15 seconds, the full midnight navy HANS tile and the word “Launch” appear together on the left as the official
+  rocket lifts on the right. The name and tile settle at 7.60 seconds. Square stays selected. Hold this pose
   to the end of the scene. The rocket eases to a stop in the upper right, its trail still glowing.
 - **Where to look:** nowhere new until the last word. Then the rocket, because it moves, and the name it leads to.
 - **Portrait:** the page slides down so the sky opens between 96 and 560 pixels. The tile and “Launch” sit at the left of
-  that sky on one line. The rocket rises up the right edge, from the “Launch” icon near the right end of the bottom bar,
-  passing beside the card and never over the names. The card rests between 600 and 1360.
+  that sky on one line. The rocket climbs on the right of the sky. Its trail clears the credits
+  and the navigation stays still. The card rests between 600 and 1360.
 - **Landscape:** the card does not move. The tile and “Launch” sit in the sky between 1140 and 1560 pixels across. The
   rocket rises to their right, between 1620 and 1820, from just above the caption band to the upper third.
 - **Transition:** hold; the thumb enters the still picture.
@@ -115,7 +115,9 @@ confirmed with the narrator before the picture is locked.
 
 - **0.00–0.85 seconds** — No narration.
 - **0.85–2.40 seconds** — “The fourth badge fits.”
+- **2.40–2.60 seconds** — No narration.
 - **2.60–4.85 seconds** — “That’s The Factory, on Square.”
+- **4.85–5.10 seconds** — No narration.
 - **5.10–7.60 seconds** — “So, how can I help a launch?”
 - **7.60–9.00 seconds** — No narration.
 
@@ -127,10 +129,10 @@ with the small pause after “So” that the comma gives it.
 | Time | Picture | Word, sound or pause |
 |---|---|---|
 | 0.80 | The gold badge lands | The film’s own click, then the voice enters |
-| 2.20 | The pull back starts | The first marimba note, as “fits” ends |
+| 2.20 | The pull back starts | The first marimba note under “fits”, which ends at 2.40 |
 | 3.50 | The card is still | Just before “on Square” |
 | 5.00 | The sky opens | The breath before “So” |
-| 7.15 | The rocket lifts | The word “launch” |
+| 7.15 | The name and tile appear as the rocket lifts | The word “launch” |
 | 7.60 | The tile and “Launch” settle | The pause after the question |
 | 8.50 | The thumb rests on “Share” | A soft fingertip touch |
 
@@ -153,8 +155,8 @@ These are set in the picture. They are not narration and are not read aloud as a
 - Inside the published shot, 0.00 to 2.20 seconds: “All four fit!”.
 - On the page, from 3.50 to 9.00 seconds: “Square”, “The Factory”, “Watch film”, “@byron”, “Collaboration from”, “@sss”,
   “@hansian”, “@davidiach” and “Share”.
-- In the navigation: the page’s own entries. Only “Square”, then “Launch”, is ever lit.
-- In the sky, from 7.60 to 9.00 seconds: the HANS tile and “Launch”, in Unbounded Bold.
+- Keep “Square” lit in the navigation. Jonah selects “Launch” in Scene 04.
+- In the sky, the HANS tile and “Launch” in Unbounded Bold appear at 7.15 seconds and settle by 7.60.
 
 On mute, the caption carries the story and the two names in the picture, “Square” and “Launch”, say where each thing
 lives. The names of the makers stay up for five and a half seconds.
