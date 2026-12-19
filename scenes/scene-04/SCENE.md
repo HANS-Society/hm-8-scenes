@@ -42,8 +42,8 @@ stays readable even when the card is edge-on.
 - **Portrait:** the navigation bar sits at 1400 to 1510 pixels down, as in Scene 01. The thumb comes from the lower right.
 - **Landscape:** the same page is laid out wide to use the frame, with the navigation across the top as in Scene 01. The
   same green-cuffed thumb comes in from the right, so Jonah does not seem to change device.
-- **Transition:** let the rocket hop after the tap, then cut to the Launch page at 35.90. The navigation bar does not return after the cut, which keeps the
-  space under the card free.
+- **Transition:** let the rocket hop after the tap, then cut to the Launch page at 35.90. Drop the navigation bar
+  on the cut to leave space for the contest terms.
 
 ### Shot 2 · 35.90–41.00 seconds · Droplet
 
@@ -52,8 +52,8 @@ stays readable even when the card is edge-on.
 - **Action:** the page title “Launch” is in place on the first frame, with night sky at the left and the rocket and its
   trail at the right. The card shows a small green watering can, “Example app” in its corner and an empty rounded slot
   under “Before release · suggest a name”. From 36.50 to 37.40 seconds the letters of “Droplet” land one by one in the
-  slot. Jonah taps “Submit name” at 37.55 seconds. An amber “Suggested” chip marks his entry. The tab below
-  the slot has shown “Name contest”, “Eligible residents vote” and “Voting earns nothing” since 35.90. At 37.90,
+  slot. Jonah taps “Submit name” at 37.55 seconds. An amber “Suggested” chip marks his entry. The contest tab
+  has shown “Name contest”, “Eligible residents vote” and “Voting earns nothing” since 35.90. At 37.90,
   add only “Top 3 can earn UBAI after review” beside the official UBAI coin. Leave it still through 41.00.
 - **Where to look:** the slot filling with “Droplet”, then “Suggested”, then the prize. Each starts only when the one before
   has stopped.
@@ -88,8 +88,8 @@ stays readable even when the card is edge-on.
   bracket ties both slots to the same resident vote and prize terms. Restore the coin and “Voting earns nothing”
   with those terms at 46.70. Only the logo condition is new. Hold the entire tab still from 46.70 until 50.00.
 - **Where to look:** the new slot and its threshold. Keep the bracket visible to connect the two contests.
-- **Portrait:** the card shrinks slightly, to 380 to 960 pixels down. The two slots sit at 990 to 1200, the vote line at
-  1230 to 1370 and the last line at 1400 to 1480.
+- **Portrait:** the card shrinks slightly, to 380 to 960 pixels down. The two slots sit at 990 to 1200, the vote and prize
+  lines at 1230 to 1370 and the last line at 1400 to 1480.
 - **Landscape:** the slots, the vote line and the last line form one column at the right, 1060 to 1824 pixels across, beside
   the card.
 - **Transition:** “Suggested” stays in place. Start the camera rise at 50.00 in Scene 05.
@@ -166,8 +166,7 @@ These are set in the picture, apart from the timed narration.
 | “Logo contest · unlocks at $1,000 net revenue” | 46.70–50.00 | 3.3 seconds |
 
 “Submit name” matches the Launch form. “Suggested” is the film’s shorthand for the confirmation “Name submitted.”
-The UBAI coin appears only beside the prize. The revenue line is plain
-white, on the other face of the card, so HANS revenue and UBAI prizes never share a surface.
+Only the prize carries the UBAI coin. The revenue line stays plain white on the other face of the card.
 
 ### For the author
 

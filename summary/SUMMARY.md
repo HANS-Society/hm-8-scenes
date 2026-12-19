@@ -2,9 +2,9 @@
 
 ## TL;DR
 
-A badge finds a place on a small phone. A few seconds later, Nia finds hers. She shares The Factory on Square and Jonah watches through her link. I understood the difference between joining and earning at 22.10, when the lock tugged and stayed shut beside “Joined”. Jonah then opens Launch and suggests Droplet for a fictional app. The two cards at the end give viewers a choice they can act on.
+The fourth badge finds a place on a small phone. Then Nia finds hers. She shares The Factory on Square and joins its pool when Jonah watches through her link for five seconds. At 22.10 the lock tugs and stays shut beside “Joined”. That’s when I understood why Nia still has to wait to claim. Jonah then opens Launch and suggests Droplet for a fictional app. We end on both things the viewer can do.
 
-I recommend signing off on the 58-second story if you approve the updated Square rules, the separate Launch screen and the new placement of the closing words. The main editorial decision is Scene 04. I’d keep the logo contest and leave the feedback bounty for its own example. Its conditions won’t fit the same reading pause. If feedback must stay, send that scene back for more time before recording.
+I recommend signing off on this 58-second board with the updated Square rules, separate Launch screen and revised closing captions. Nia’s link still connects the two actions. Scene 04 needs your decision. I’d keep the logo contest and give the feedback bounty its own example. Its conditions won’t fit the same reading pause. If feedback must stay, send that scene back for more time before recording.
 
 ## Running time
 
@@ -18,7 +18,7 @@ All 19 shots use seconds from the start of the film. The shot lengths below are 
 | Scene 04 | 34–50 seconds | 16 seconds | 1.90 + 5.10 + 5.40 + 3.60 |
 | Scene 05 | 50–58 seconds | 8 seconds | 1.10 + 0.90 + 6.00 |
 
-I timed the central cue against playback. From the tap at 13.90, the first four seconds end at 14.90, 15.90, 16.90 and 17.90. The fifth lands at 18.90, exactly on the change from Jonah’s caption to Nia’s. A pause in playback would pause the count. The counter runs on to 0:07.
+Scene 02 carries the central sound cue. From the first frame of playback at 13.90, place four quiet ticks at 14.90, 15.90, 16.90 and 17.90. The fifth beat lands at 18.90, exactly five seconds later, on the change from Jonah’s caption to Nia’s. Only playback advances the ring. The counter continues to 0:07.
 
 The revised voice cues occupy 38.10 seconds. Counting “one hundred thousand” and spelling out UBAI gives 94 spoken words, about 148 words a minute while speaking. That is a timing estimate. The narrator still needs to try both cuts. All speech, caption changes and rests use the same film clock.
 
@@ -30,11 +30,11 @@ The gold star clicks into a second row at 0.80. The camera pulls back on the fir
 
 ### Scene 02
 
-Nia copies her link and sends it to Jonah, signed in on his first visit to this film. His tap sounds plain. The click and chime belong to five seconds of actual play. Only Nia’s place lights. Jonah keeps watching. Her card lifts and falls into the tray with a wooden click at 21.15. The marimba drops out at 21.20 and leaves the chord hanging.
+Nia copies her link and sends it to Jonah, signed in on his first visit to this film. His tap sounds plain. The click and chime wait for five seconds of actual play. Only Nia’s place lights. Jonah keeps watching. Her card lifts and falls into the tray with a wooden click at 21.15. The marimba drops out at 21.20 and leaves the chord hanging.
 
 ### Scene 03
 
-The closed lock tugs beside “Joined”. Signed-in first visits and verified external impressions feed The Factory’s goal of 100,000 impressions. Guest plays can qualify a share but add no milestone impressions. Video views stay separate. The official UBAI coin marks 1 million UBAI to split equally among qualifying sharers once the goal is reached. The meter stays short. No payout sounds. The tray folds into the same narrow bar on Jonah’s Square card at 34.00.
+The closed lock tugs beside “Joined”. Signed-in first visits and verified external impressions feed The Factory’s goal of 100,000 impressions. Guest plays can qualify a share but add no milestone impressions. Video views stay separate. The official UBAI coin marks 1 million UBAI to split equally among qualifying sharers once the goal is reached. The meter stays short. A low tone introduces the amount while the lock stays shut. The tray folds into the same narrow bar on Jonah’s Square card at 34.00.
 
 ### Scene 04
 
@@ -46,19 +46,24 @@ The camera finds both cards. The narrator says exactly “Share a film. Help nam
 
 ## Against the storyline
 
-**Scene 01, Shots 1–3.** Keep the published badge drop and original click. The star wraps below the row. The Square release confirms the credits above. Its caption track leaves the proposed 40.00–42.20 excerpt clear of dialogue cues. Match the actual landing and sound to the master before cutting. Replace the old “Content” shelf and “on Launch” line with “That’s The Factory, on Square.” I kept Square selected while the rocket introduces Launch. Switching pages here would lose the film Nia is about to share.
+**Scene 01, Shots 1–3.** Keep the published badge drop and original click. The star wraps below the row. The Square release confirms the credits above. Keep those names off the fictional app. Its caption track leaves the proposed 40.00–42.20 excerpt clear of dialogue cues. Match the actual landing and sound to the master before cutting. Replace the old “Content” shelf and “on Launch” line with “That’s The Factory, on Square.” I kept Square selected while the rocket introduces Launch above the card in portrait and to its right in landscape. Switching pages here would lose the film Nia is about to share.
 
-**Scene 02, Shots 1–4.** The signed fast ten-second count is obsolete. Use five real seconds. Square’s Share sheet offers “Copy link”. I separated that press from sending the message and kept “Passport complete” with Nia’s profile. A new guest also qualifies a link after five seconds. One viewer credits one sharer per film. Each qualifying sharer gets one place. In portrait the banner now clears the player by 20 pixels. In landscape the result travels back from Jonah on the right to Nia on the left. Her confirmation stays readable across the cut for 4.10 seconds.
+**Scene 02, Shots 1–4.** The signed fast ten-second count is obsolete. Use five real seconds. Square’s Share sheet offers “Copy link”. I separated that press from sending the message and kept “Passport complete” with Nia’s profile. A new guest can also qualify the link with five seconds of playback. One viewer credits one sharer per film. Each qualifying sharer gets one place. In portrait the banner now clears the player by 20 pixels. In landscape the result travels back from Jonah on the right to Nia on the left. Her confirmation stays readable across the cut for 4.10 seconds.
 
-**Scene 03, Shots 2–4.** The Factory’s Square record confirms the first milestone and amount. Use a sliver instead of a third to avoid suggesting live progress. The grey claim label carries the end of the signed sentence. I separated the bonuses that previously arrived together. At 27.20 the first line shows Nia’s existing HANS referrer can receive an extra 10% of her claim. At 30.50 the second names the recipient of the separate creator bonus. For a Factory film the original Hivemind author earns an extra 10% of the pool. Sharing leaves the referral unchanged. Nia keeps her full share.
+**Scene 03, Shots 2–4.** The Factory’s Square record confirms the first milestone and amount. Use a sliver of fill to avoid suggesting the film is already a third of the way there. The grey label “Claim when unlocked” carries the end of the signed sentence. I moved the coin up to appear with it and staggered the bonus lines. Stack them in portrait and separate them into columns in landscape.
 
-**Scene 04, Shots 2–4.** Replace the scroll to “Apps” with a tap on Launch. “Submit name” is the form button. The amber “Suggested” chip illustrates the confirmation. I shortened the first spoken line so “Before release” stays on the card and the prize gets 3.10 seconds free of narration. In both contests eligible residents vote, the top three can earn UBAI after review and voting earns nothing. The coin disappears before the HANS revenue line. On the return, only the logo threshold is new. It unlocks at $1,000 in net revenue.
+- At 27.20, Nia’s existing HANS referrer appears beside an extra 10% of her eventual claim. Sharing leaves that referral unchanged. Nia keeps her full share.
+- At 30.50, the film icon identifies the original Hivemind author. For a Factory film, that author earns the separate creator bonus of 10% of the pool.
 
-The 43 words on the old contest card would need about 17 seconds at 150 words a minute. On mute, test the reverse at 41.60–46.40 first. It gives the ten-word revenue line 4.80 seconds alongside narration captions. Keep the line on two rows if necessary. The final 3.30 seconds are for the logo condition. Adding feedback there would bury the requirement for an open bounty, verified use and useful feedback, with one award per member after review.
+**Scene 04, Shots 1–4.** Replace the scroll to “Apps” with a tap on Launch. “Submit name” is the form button. The amber “Suggested” chip illustrates the confirmation. I shortened the first spoken line so “Before release” stays on the card and the prize gets 3.10 seconds free of narration. In both contests eligible residents vote, the top three can earn UBAI after review and voting earns nothing. The official UBAI coin sits beside the prize and disappears before the HANS revenue line. When the card turns back, the only new condition is the $1,000 in net revenue needed to open the logo contest.
+
+**Reading risk in Scene 04, Shot 3.** The ten-word revenue line has 4.80 seconds, enough on its own. It competes with the origin caption. Test the two-line portrait version and the wide card on mute. If viewers miss the currency, let the selected idea and the builders show the origin. With your approval, narrate the revenue line verbatim so viewers only read it once.
+
+Scene 04, Shot 4 has 3.30 still seconds for the logo threshold. The old 43-word stack would take about 17 seconds at 150 words a minute. A feedback example needs an open bounty, verified use and useful feedback, with one award per member after review.
 
 **Scene 05, Shots 1–3.** The picture replaces the shared shelf with two distinct views. Stack Square over Launch in portrait with the invitation below. In landscape put the cards side by side on the left and the invitation on the right. The official tile replaces the white mark. Keep “Launch with HANS”, https://app.joinhans.io/launch and “Powered by HANS Society” together. Set “HANS Society” in Unbounded Bold.
 
-The narration stays as signed. I put the two actions with their cards because clearing a caption at 52.55 would interrupt the hold. Keep all three lines in the separate timed caption file. Freeze the rocket’s looping flame, orbit and trail too. From 52.00 to 58.00 the picture is still and the lower fifth clear. Six seconds gives a muted viewer time to read the invitation and address. Keep supporting details secondary.
+The narration stays as signed. I put the two actions with their cards because clearing a caption at 52.55 would interrupt the hold. Keep all three lines in the separate timed caption file. Freeze the rocket’s looping flame, orbit and trail too. From 52.00 to 58.00 the picture is still and the lower fifth clear. A muted viewer has time to read the invitation, address and credit once. Keep the card details secondary.
 
 ## What it needs
 
